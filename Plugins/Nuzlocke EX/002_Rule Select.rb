@@ -152,7 +152,7 @@ module ChallengeModes
         end
         if rule == :MODOASISTIDO && !selected_rules.include?(:MODOASISTIDO)
           # if pbConfirmMessage(_INTL("¿Quieres recibir resurrecciones luego de vencer a líderes de gimnasio?"))
-            cmd = pbMessage(_INTL("¿Cuántas resurrecciones quieres?"), [_INTL("1"), _INTL("3"), _INTL("Cancelar")], -1)
+            cmd = pbMessage(_INTL("¿Cuántas resurrecciones quieres?"), [_INTL("1"), _INTL("Cancelar")], -1)
             if cmd == 0
               $PokemonGlobal.sacred_ash_count = 1
             elsif cmd == 1
