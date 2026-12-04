@@ -4,15 +4,14 @@ end
 
 class PokemonRuleSet
   def hasRegistrableTeam?(list)
-    return false if !list || list.empty?
-    (1..self.maxTeamLength).each do |x|
-      pbEachCombination(list, x) { |comb|
+    return false if !list || list.length<self.minTeamLength
+    (self.minTeamLength..self.maxTeamLength).each do |x|
+      pbEachCombination(list,x){|comb|
         return true if canRegisterTeam?(comb)
       }
     end
     return false
   end
-
   
   def hasValidTeam?(team)
     if !team || team.length<self.minTeamLength
@@ -46,51 +45,17 @@ class PokemonOnlineRules
   attr_reader :ruleset
   attr_reader :levelAdjustment
   attr_reader :battlerules
-  attr_reader :random_battle
-  attr_reader :random_config
   attr_reader :rules_hash
-  
   
   def initialize
     @team_preview = 0
-    @random_battle = false
-    @ruleset = ruleset ? ruleset : PokemonRuleSet.new
+    @ruleset=ruleset ? ruleset : PokemonRuleSet.new
     @levelAdjustment=nil
     @battlerules=[]
-    @rules_hash = {
-      battle: [],
-      pokemon: [],
-      subset: [],
-      team: [],
-      level_adjust: nil,
-      random_config: nil
-    }
-    @random_config = {
-      allow_mega: false,
-      allow_mega_item: false,
-      allow_singulars: false,
-      allow_major_legendaries: false,
-      allow_minor_legendaries: false,
-      allow_ultra_beasts: false,
-      allow_paradoxes: false
-    }
+    @rules_hash={:battle=>[],:pokemon=>[], :subset=>[], :team=>[],:level_adjust=>nil}
   end
-
+  
   def team_preview?; return @team_preview>0; end
-
-  def random_battle?; return @random_battle; end
-
-  def setRandomBattle
-    @random_battle = true
-  end
-
-  def unsetRandomBattle
-    @random_battle = false
-  end
-
-  def set_random_battle_config(config)
-    @random_config = config
-  end
   
   def number
     return self.ruleset.number
@@ -107,16 +72,15 @@ class PokemonOnlineRules
   end
   
   def adjustLevels(party1,party2)
-    if @levelAdjustment && @levelAdjustment.type==LevelAdjustment::BOTH_TEAMS
-      ret = @levelAdjustment.adjustLevels(party1,party2)
-      return ret
+    if @levelAdjustment && @levelAdjustment.type==LevelAdjustment::BothTeams
+      return @levelAdjustment.adjustLevels(party1,party2)
     else
       return nil
     end
   end
 
   def unadjustLevels(party1,party2,adjusts)
-    if @levelAdjustment && adjusts && @levelAdjustment.type==LevelAdjustment::BOTH_TEAMS
+    if @levelAdjustment && adjusts && @levelAdjustment.type==LevelAdjustment::BothTeams
       @levelAdjustment.unadjustLevels(party1,party2,adjusts)
     end
   end

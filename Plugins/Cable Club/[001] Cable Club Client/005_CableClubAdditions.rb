@@ -3,15 +3,15 @@ class PokemonPartyScreen
     annot = []
     statuses = []
     ordinals = [
-       _INTL("NO APTO"),
-       _INTL("NO ELEGIDO"),
-       _INTL("BANEADO"),
-       _INTL("PRIMERO"),
-       _INTL("SEGUNDO"),
-       _INTL("TERCERO"),
-       _INTL("CUARTO"),
-       _INTL("QUINTO"),
-       _INTL("SEXTO")
+       _INTL("INELIGIBLE"),
+       _INTL("NOT ENTERED"),
+       _INTL("BANNED"),
+       _INTL("FIRST"),
+       _INTL("SECOND"),
+       _INTL("THIRD"),
+       _INTL("FOURTH"),
+       _INTL("FIFTH"),
+       _INTL("SIXTH")
     ]
     return nil if !ruleset.hasValidTeam?(@party)
     ret = nil
@@ -22,7 +22,7 @@ class PokemonPartyScreen
     for i in 0...@party.length
       annot[i] = ordinals[statuses[i]]
     end
-    @scene.pbStartScene(@party,_INTL("Elige un Pokémon y confirma."),annot,true)
+    @scene.pbStartScene(@party,_INTL("Choose Vinemon and confirm."),annot,true)
     loop do
       realorder = []
       for i in 0...@party.length
@@ -43,7 +43,7 @@ class PokemonPartyScreen
       if realorder.length==ruleset.number && addedEntry
         @scene.pbSelect(6)
       end
-      @scene.pbSetHelpText(_INTL("Elige al Pokémon y confirma."))
+      @scene.pbSetHelpText(_INTL("Choose Pokémon and confirm."))
       pkmnid = @scene.pbChoosePokemon
       addedEntry = false
       if pkmnid==6 # Confirm was chosen
@@ -65,17 +65,17 @@ class PokemonPartyScreen
       cmdSummary = -1
       commands = []
       if (statuses[pkmnid] || 0) == 1
-        commands[cmdEntry = commands.length]   = _INTL("Seleccionar")
+        commands[cmdEntry = commands.length]   = _INTL("Entry")
       elsif (statuses[pkmnid] || 0) > 2
-        commands[cmdNoEntry = commands.length] = _INTL("No seleccionar")
+        commands[cmdNoEntry = commands.length] = _INTL("No Entry")
       end
       pkmn = @party[pkmnid]
-      commands[cmdSummary = commands.length]   = _INTL("Detalles")
-      commands[commands.length]                = _INTL("Cancelar")
-      command = @scene.pbShowCommands(_INTL("¿Qué hacer con {1}?",pkmn.name),commands) if pkmn
+      commands[cmdSummary = commands.length]   = _INTL("Summary")
+      commands[commands.length]                = _INTL("Cancel")
+      command = @scene.pbShowCommands(_INTL("Do what with {1}?",pkmn.name),commands) if pkmn
       if cmdEntry>=0 && command==cmdEntry
         if realorder.length>=ruleset.number && ruleset.number>0
-          pbDisplay(_INTL("No puedes elegir más de {1} Pokémon.",ruleset.number))
+          pbDisplay(_INTL("No more than {1} Pokémon may enter.",ruleset.number))
         else
           statuses[pkmnid] = realorder.length+3
           addedEntry = true

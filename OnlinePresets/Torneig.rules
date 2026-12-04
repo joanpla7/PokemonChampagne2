@@ -1,0 +1,14 @@
+Combate Nivel 100
+Combate individual a nivel 100.
+1
+1,6
+FixedLevelAdjustment;int;100
+2
+EndlessClause
+SleepClause
+1
+NonEggRestriction
+0
+2
+SpeciesClause
+ItemClause

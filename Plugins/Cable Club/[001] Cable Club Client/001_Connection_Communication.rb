@@ -11,9 +11,6 @@ class Connection
       socket = TCPSocket.open(host, port)
       connection = Connection.new(socket)
       yield connection
-    rescue Errno::ETIMEDOUT
-      raise Disconnected.new("connection timed out")
-    rescue
     end
   end
 
@@ -141,8 +138,6 @@ class RecordParser
       return true
     elsif field == "false"
       return false
-    elsif !field || field.empty?
-      return false
     else
       raise Connection::ProtocolError.new("Expected bool, got #{field}")
     end
@@ -165,12 +160,8 @@ class RecordParser
 
   def sym
     raise Connection::ProtocolError.new("Expected sym, got EOL") if @fields.empty?
-    val = @fields.pop
-    # Parche: Convertir símbolos inválidos conocidos a válidos
-    val = "none" if val == "None"
-    val.to_sym
+    @fields.pop.to_sym
   end
-
 
   def to_s; @fields.reverse.join(", ") end
 end
@@ -189,7 +180,6 @@ class RecordWriter
 
   def escape!(s)
     t=s.clone(freeze: false)
-    t.force_encoding("UTF-8") if t.respond_to?(:force_encoding)
     t.gsub!("\\", "\\\\")
     t.gsub!(",", "\,")
     return t

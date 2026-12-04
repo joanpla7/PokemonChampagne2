@@ -1,0 +1,106 @@
+2026-12-04 13:30:46,290: INFO: ---------------
+2026-12-04 13:30:46,417: INFO: Started Server on 127.0.0.1:9999
+2026-12-04 13:47:38,620: INFO: Stopping Server
+2026-12-04 13:48:00,907: INFO: ---------------
+2026-12-04 13:48:01,004: INFO: Started Server on 127.0.0.1:25565
+2026-12-04 13:58:15,699: INFO: 127.0.0.1:52742/connecting: connect
+2026-12-04 13:58:15,703: INFO: 127.0.0.1:52742/connecting: disconnected (invalid party)
+2026-12-04 13:58:44,515: INFO: 127.0.0.1:52744/connecting: connect
+2026-12-04 13:58:44,520: INFO: 127.0.0.1:52744/connecting: disconnected (invalid party)
+2026-12-04 14:01:24,027: INFO: Stopping Server
+2026-12-04 14:01:31,645: INFO: ---------------
+2026-12-04 14:01:31,738: INFO: Started Server on 127.0.0.1:25565
+2026-12-04 14:01:51,632: INFO: 127.0.0.1:50668/connecting: connect
+2026-12-04 14:01:51,636: DEBUG: 127.0.0.1:50668/connecting: Trainer sd, id 21759 (0xd39954ff) -> Searching 12345678
+2026-12-04 14:01:51,636: DEBUG: Species: SCORBUNNY
+2026-12-04 14:01:51,637: DEBUG: invalid ability: false
+2026-12-04 14:01:51,637: DEBUG: Errors: ['invalid ability', "invalid literal for int() with base 10: 'STAKEOUT'"]
+2026-12-04 14:01:51,637: DEBUG: --END PARTY VALIDATION--
+2026-12-04 14:01:51,637: INFO: 127.0.0.1:50668/connecting: disconnected (invalid party)
+2026-12-04 14:05:31,818: INFO: Refreshing Rules due to changes
+2026-12-04 14:06:32,411: INFO: Refreshing Rules due to changes
+2026-12-04 14:07:24,912: INFO: Stopping Server
+2026-12-04 14:07:35,355: INFO: ---------------
+2026-12-04 14:07:35,452: INFO: Refreshing Rules due to changes
+2026-12-04 14:07:35,453: INFO: Started Server on 127.0.0.1:25565
+2026-12-04 14:09:24,463: INFO: Stopping Server
+2026-12-04 14:09:27,459: INFO: ---------------
+2026-12-04 14:09:27,555: INFO: Refreshing Rules due to changes
+2026-12-04 14:09:27,556: INFO: Started Server on 127.0.0.1:25565
+2026-12-04 14:09:47,661: INFO: 127.0.0.1:57196/connecting: connect
+2026-12-04 14:09:47,664: DEBUG: 127.0.0.1:57196/connecting: Trainer sd, id 21759 (0xd39954ff) -> Searching 21759
+2026-12-04 14:09:47,664: DEBUG: Species: SCORBUNNY
+2026-12-04 14:09:47,664: DEBUG: -------
+2026-12-04 14:09:47,664: DEBUG: --END PARTY VALIDATION--
+2026-12-04 14:10:11,678: INFO: 127.0.0.1:57196/finding: disconnected (client disconnected)
+2026-12-04 14:10:41,422: INFO: 127.0.0.1:57213/connecting: connect
+2026-12-04 14:10:41,427: DEBUG: 127.0.0.1:57213/connecting: Trainer sd, id 21759 (0xd39954ff) -> Searching 21759
+2026-12-04 14:10:41,427: DEBUG: Species: SCORBUNNY
+2026-12-04 14:10:41,427: DEBUG: -------
+2026-12-04 14:10:41,427: DEBUG: --END PARTY VALIDATION--
+2026-12-04 14:10:47,739: INFO: 127.0.0.1:57214/connecting: connect
+2026-12-04 14:10:47,743: DEBUG: 127.0.0.1:57214/connecting: Trainer sd, id 21759 (0xd39954ff) -> Searching 21759
+2026-12-04 14:10:47,744: DEBUG: Species: SCORBUNNY
+2026-12-04 14:10:47,744: DEBUG: -------
+2026-12-04 14:10:47,744: DEBUG: --END PARTY VALIDATION--
+2026-12-04 14:10:47,744: INFO: 127.0.0.1:57213/connected: connected to 127.0.0.1:57214/connected
+2026-12-04 14:10:47,744: INFO: 127.0.0.1:57214/connected: connected to 127.0.0.1:57213/connected
+2026-12-04 14:11:29,650: INFO: 127.0.0.1:64176/connecting: connect
+2026-12-04 14:11:29,656: DEBUG: 127.0.0.1:64176/connecting: Trainer sd, id 21759 (0xd39954ff) -> Searching 21759
+2026-12-04 14:11:29,656: DEBUG: Species: SCORBUNNY
+2026-12-04 14:11:29,656: DEBUG: -------
+2026-12-04 14:11:29,656: DEBUG: --END PARTY VALIDATION--
+2026-12-04 14:11:33,273: INFO: 127.0.0.1:64177/connecting: connect
+2026-12-04 14:11:33,278: DEBUG: 127.0.0.1:64177/connecting: Trainer sd, id 21759 (0xd39954ff) -> Searching 21759
+2026-12-04 14:11:33,278: DEBUG: Species: SCORBUNNY
+2026-12-04 14:11:33,278: DEBUG: -------
+2026-12-04 14:11:33,278: DEBUG: --END PARTY VALIDATION--
+2026-12-04 14:11:33,278: INFO: 127.0.0.1:64176/connected: connected to 127.0.0.1:64177/connected
+2026-12-04 14:11:33,278: INFO: 127.0.0.1:64177/connected: connected to 127.0.0.1:64176/connected
+2026-12-04 14:12:09,205: INFO: 127.0.0.1:57214/connected: disconnected (client disconnected)
+2026-12-04 14:12:09,205: INFO: 127.0.0.1:57213/connected: disconnected (peer disconnected)
+2026-12-04 14:12:56,465: INFO: 127.0.0.1:64177/connected: disconnected (client disconnected)
+2026-12-04 14:12:56,465: INFO: 127.0.0.1:64176/connected: disconnected (peer disconnected)
+2026-12-04 14:18:07,275: INFO: 127.0.0.1:58981/connecting: connect
+2026-12-04 14:18:07,280: DEBUG: 127.0.0.1:58981/connecting: Trainer sd, id 21759 (0xd39954ff) -> Searching 21759
+2026-12-04 14:18:07,280: DEBUG: Species: SCORBUNNY
+2026-12-04 14:18:07,280: DEBUG: -------
+2026-12-04 14:18:07,280: DEBUG: --END PARTY VALIDATION--
+2026-12-04 14:18:15,739: INFO: 127.0.0.1:51457/connecting: connect
+2026-12-04 14:18:15,744: DEBUG: 127.0.0.1:51457/connecting: Trainer sd, id 21759 (0xd39954ff) -> Searching 21759
+2026-12-04 14:18:15,744: DEBUG: Species: SCORBUNNY
+2026-12-04 14:18:15,744: DEBUG: -------
+2026-12-04 14:18:15,744: DEBUG: --END PARTY VALIDATION--
+2026-12-04 14:18:15,744: INFO: 127.0.0.1:58981/connected: connected to 127.0.0.1:51457/connected
+2026-12-04 14:18:15,744: INFO: 127.0.0.1:51457/connected: connected to 127.0.0.1:58981/connected
+2026-12-04 14:18:38,852: INFO: 127.0.0.1:51457/connected: disconnected (client disconnected)
+2026-12-04 14:18:38,853: INFO: 127.0.0.1:58981/connected: disconnected (peer disconnected)
+2026-12-04 14:22:28,919: INFO: 127.0.0.1:62358/connecting: connect
+2026-12-04 14:22:28,921: DEBUG: 127.0.0.1:62358/connecting: Trainer sd, id 21759 (0xd39954ff) -> Searching 21759
+2026-12-04 14:22:28,921: DEBUG: Species: SCORBUNNY
+2026-12-04 14:22:28,921: DEBUG: -------
+2026-12-04 14:22:28,921: DEBUG: --END PARTY VALIDATION--
+2026-12-04 14:22:30,200: INFO: 127.0.0.1:62530/connecting: connect
+2026-12-04 14:22:30,205: DEBUG: 127.0.0.1:62530/connecting: Trainer sd, id 21759 (0xd39954ff) -> Searching 21759
+2026-12-04 14:22:30,205: DEBUG: Species: SCORBUNNY
+2026-12-04 14:22:30,205: DEBUG: -------
+2026-12-04 14:22:30,205: DEBUG: --END PARTY VALIDATION--
+2026-12-04 14:22:30,205: INFO: 127.0.0.1:62358/connected: connected to 127.0.0.1:62530/connected
+2026-12-04 14:22:30,205: INFO: 127.0.0.1:62530/connected: connected to 127.0.0.1:62358/connected
+2026-12-04 14:23:13,400: INFO: 127.0.0.1:62530/connected: disconnected (client disconnected)
+2026-12-04 14:23:13,401: INFO: 127.0.0.1:62358/connected: disconnected (peer disconnected)
+2026-12-04 14:28:36,197: INFO: 127.0.0.1:61472/connecting: connect
+2026-12-04 14:28:36,200: DEBUG: 127.0.0.1:61472/connecting: Trainer sd, id 21759 (0xd39954ff) -> Searching 21759
+2026-12-04 14:28:36,200: DEBUG: Species: SCORBUNNY
+2026-12-04 14:28:36,200: DEBUG: -------
+2026-12-04 14:28:36,200: DEBUG: --END PARTY VALIDATION--
+2026-12-04 14:28:38,162: INFO: 127.0.0.1:61473/connecting: connect
+2026-12-04 14:28:38,167: DEBUG: 127.0.0.1:61473/connecting: Trainer sd, id 21759 (0xd39954ff) -> Searching 21759
+2026-12-04 14:28:38,167: DEBUG: Species: SCORBUNNY
+2026-12-04 14:28:38,167: DEBUG: -------
+2026-12-04 14:28:38,167: DEBUG: --END PARTY VALIDATION--
+2026-12-04 14:28:38,167: INFO: 127.0.0.1:61472/connected: connected to 127.0.0.1:61473/connected
+2026-12-04 14:28:38,167: INFO: 127.0.0.1:61473/connected: connected to 127.0.0.1:61472/connected
+2026-12-04 14:29:19,533: INFO: 127.0.0.1:61473/connected: disconnected (client disconnected)
+2026-12-04 14:29:19,534: INFO: 127.0.0.1:61472/connected: disconnected (peer disconnected)
+2026-12-04 17:23:41,296: INFO: Stopping Server

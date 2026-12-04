@@ -44,7 +44,7 @@ module CableClub
   def self.do_mix_records(msgwindow,connection)
     RecordMixer.each do |sym|
       record_name = RecordMixer.record_name(sym)
-      yield _INTL("Preparando {1} Datos",record_name) if block_given?
+      yield _INTL("Preparing {1} Data",record_name) if block_given?
       connection.send do |writer|
         writer.sym(sym.to_sym)
         RecordMixer.write_record(sym, writer)
@@ -55,7 +55,7 @@ module CableClub
       record_name = RecordMixer.record_name(sym)
       ret = false
       loop do
-        yield _INTL("Recibiento {1} Datos",record_name) if block_given?
+        yield _INTL("Receiving {1} Data",record_name) if block_given?
         Graphics.update
         Input.update
         connection.update do |record|
@@ -64,7 +64,7 @@ module CableClub
             RecordMixer.parse_record(sym, record)
             ret = true
           else
-            echoln "Unknown message: #{type}"
+            raise "Unknown message: #{type}"
           end
         end
         break if ret
@@ -73,7 +73,7 @@ module CableClub
     
     RecordMixer.each do |sym|
       record_name = RecordMixer.record_name(sym)
-      yield _INTL("Procesando {1} Datos",record_name) if block_given?
+      yield _INTL("Processing {1} Data",record_name) if block_given?
       RecordMixer.finalize_record(sym)
     end
   end

@@ -1,8 +1,8 @@
 module CableClub
-  HOST = "188.245.253.191"
+  HOST = "127.0.0.1"
   PORT = 25565
+  
   FOLDER_FOR_BATTLE_PRESETS = "OnlinePresets"
-  GROUP_ID_LENGTH = 8
   
   ONLINE_TRAINER_TYPE_LIST = [
     [:POKEMONTRAINER_Red,:POKEMONTRAINER_Leaf],
@@ -12,16 +12,16 @@ module CableClub
   ]
   
   ONLINE_WIN_SPEECHES_LIST = [
-    _INTL("¡Gané!"),
-    _INTL("Es todo gracias a mi equipo."),
-    _INTL("¡Conseguimos hacernos con la victoria!"),
-    _INTL("¡Qué batalla, fue divertida!")
+    _INTL("I won!"),
+    _INTL("It's all thanks to my team."),
+    _INTL("We secured the victory!"),
+    _INTL("This battle was fun, wasn't it?")
   ]
   ONLINE_LOSE_SPEECHES_LIST = [
-    _INTL("¡Perdí...!"),
-    _INTL("¡Estaba seguro de mi equipo también!"),
-    _INTL("¡Eso era la única cosa que quería evitar!"),
-    _INTL("¡Qué batalla, fue divertida!")
+    _INTL("I lost..."),
+    _INTL("I was confident in my team too."),
+    _INTL("That was the one thing I wanted to avoid."),
+    _INTL("This battle was fun, wasn't it?")
   ]
   
   ENABLE_RECORD_MIXER = false

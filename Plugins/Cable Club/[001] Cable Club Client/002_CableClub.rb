@@ -1,104 +1,36 @@
-class Pokemon
-  attr_accessor :mega_ability
-end
-class Player < Trainer
-  # Stats for online activities
-  def online_stats
-    @online_stats ||= {
-      battles_wins: 0,
-      battles_lost: 0,
-      trade_count: 0
-    }
-  end
-
-  def online_battles_wins
-    online_stats[:battles_wins]
-  end
-
-  def online_battles_lost
-    online_stats[:battles_lost]
-  end
-
-  def online_trade_count
-    online_stats[:trade_count]
-  end
-
-  def register_online_win
-    online_stats[:battles_wins] += 1
-  end
-
-  def register_online_loss
-    online_stats[:battles_lost] += 1
-  end
-
-  def register_online_trade
-    online_stats[:trade_count] += 1
-  end
+class GameStats
+  def online_link_count;   return @online_link_count   || 0; end
+  def online_battles_wins; return @online_battles_wins || 0; end
+  def online_battles_lost; return @online_battles_lost || 0; end
+  def online_trade_count;  return @online_trade_count  || 0; end
+  
+  attr_writer :online_link_count
+  attr_writer :online_battles_wins, :online_battles_lost
+  attr_writer :online_trade_count
 end
 
 module CableClub
-  @@fainted_before_battle = []
-
-  ACTIVITY_OPTIONS = {:battle => _INTL("Combate"),
-                      :trade => _INTL("Intercambio"),
-                      :record_mix => _INTL("Mezclar registros")}
+  ACTIVITY_OPTIONS = {:battle => _INTL("battle"),
+                      :trade => _INTL("trade"),
+                      :record_mix => _INTL("mix records")}
   def self.pokemon_order(client_id)
-    case client_id % 2
-    when 0
-      [0, 2, 1, 3, 4, 5]  # Jugador 0 ve: sus Pokémon, luego los del rival
-    when 1
-      [1, 3, 0, 2, 5, 4]  # Jugador 1 ve: sus Pokémon, luego los del rival
-    else
-      raise "Unknown client_id: #{client_id}"
+    case client_id
+    when 0; [0, 1, 2, 3, 4, 5]
+    when 1; [1, 0, 3, 2, 5, 4]
+    else; raise "Unknown client_id: #{client_id}"
     end
-  end
-
-  def self.pokemon_order_priority(_client_id)
-    [0, 1, 2, 3, 4, 5]
   end
 
   def self.pokemon_target_order(client_id)
     case client_id
-    when 0
-      [1, 0, 3, 2, 5, 4]   # Cliente 0 ve: 0 y 2 son suyos, 1 y 3 del rival
-    when 1
-      [1, 0, 3, 2, 5, 4]   # Cliente 1 ve: 1 y 3 suyos, 0 y 2 del rival (se reordenan igual)
-    else
-      raise "Unknown client_id: #{client_id}"
+    when 0..1; [1, 0, 3, 2, 5, 4]
+    else; raise "Unknown client_id: #{client_id}"
     end
   end
-
-  def self.record_fainted_pokemon(party)
-    @@fainted_before_battle = []
-    party.each_with_index do |pkmn, i|
-      @@fainted_before_battle << i if pkmn && pkmn.fainted?
-    end
-  end
-
-  def self.heal_battle_fainted_pokemon(party)
-    return if @@fainted_before_battle.nil?
-    
-    party.each_with_index do |pkmn, i|
-      next if !pkmn || @@fainted_before_battle.include?(i)
-      # Solo cura si el Pokémon se debilitó durante el combate
-      # (no estaba debilitado antes pero ahora sí)
-      if pkmn.fainted?
-        pkmn.curar_equipo_debilitado_debug if pkmn.respond_to?(:curar_equipo_debilitado_debug)
-      end
-    end
-    
-    # Limpiar el registro
-    @@fainted_before_battle = []
-  end
-
 
   def self.do_battle(connection, client_id, seed, battle_rules, player_party, partner, partner_party)
-    if !battle_rules.random_battle? && ChallengeModes.on?(:PERMAFAINT)
-      record_fainted_pokemon($player.party)
-    end
     $player.heal_party # Avoids having to transmit damaged state.
     partner_party.each{|pkmn| pkmn.heal} # back to back battles desync without it.
-    oldlevels = battle_rules.adjustLevels(player_party, partner_party) ###
     olditems  = player_party.transform { |p| p.item_id }
     olditems2 = partner_party.transform { |p| p.item_id }
     if !DISABLE_SKETCH_ONLINE
@@ -115,25 +47,19 @@ module CableClub
     battle.items = []
     battle.internalBattle = false
     battle_rules.applyBattleRules(battle)
-    battle_rules.adjustLevels(player_party, partner_party) ###
     trainerbgm = pbGetTrainerBattleBGM(partner)
     EventHandlers.trigger(:on_start_battle)
     # XXX: Configuring Online Battle Rules
     setBattleRule("environment", :None)
     setBattleRule("weather", :None)
     setBattleRule("terrain", :None)
-    setBattleRule("backdrop", "Online")
-    setBattleRule("battlebgm", "Online.ogg")
+    setBattleRule("backdrop", "indoor1")
     BattleCreationHelperMethods.prepare_battle(battle)
     $game_temp.clear_battle_rules
     battle.time = 0
     exc = nil
     outcome = 0
-
-    # Saltamos al mapa del combate.
-    self.transfer_to_battle_room if !$game_switches[SWITCH_ONLINE_COMBATE] # Solo vamos a la sala online si aún no estamos ahí.
-
-    pbBattleAnimation(nil, (battle.singleBattle?) ? 1 : 3, [partner]) {
+    pbBattleAnimation(trainerbgm, (battle.singleBattle?) ? 1 : 3, [partner]) {
       pbSceneStandby {
         begin
           outcome = battle.pbStartBattle
@@ -141,7 +67,6 @@ module CableClub
           scene.pbEndBattle(0)
           exc = $!
         ensure
-          battle_rules.unadjustLevels(player_party,partner_party,oldlevels) ###
           if PluginManager.installed?("Terastal Phenomenon") ||
              PluginManager.installed?("[DBK] Terastallization")
             $player.tera_charged = old_tera
@@ -190,21 +115,15 @@ module CableClub
               pkmn.terastallized = false if pkmn&.tera?
             end
           end
-          
-          # NUEVA FUNCIONALIDAD: Curar Pokémon que se debilitaron solo durante el combate
-          # Solo para batallas con Pokémon del jugador (no de préstamo) y en modo Nuzlocke con muerte permanente
-          if !battle_rules.random_battle? && ChallengeModes.on?(:PERMAFAINT)
-            heal_battle_fainted_pokemon($player.party)
-          end
         end
       }
     }
     raise exc if exc
     case outcome
     when 1
-      $player.register_online_win
-    when 2, 3 
-      $player.register_online_loss
+      $stats.online_battles_wins+=1
+    when 2
+      $stats.online_battles_lost+=1
     end
   end
 
@@ -212,9 +131,6 @@ module CableClub
     my_pkmn = $player.party[index]
     $player.pokedex.register(your_pkmn)
     $player.pokedex.set_owned(your_pkmn.species)
-
-    self.transfer_to_trade_room if !$game_switches[SWITCH_ONLINE_INTERCAMBIO] 
-
     pbFadeOutInWithMusic(99999) {
       scene = PokemonTrade_Scene.new
       scene.pbStartScreen(my_pkmn, your_pkmn, $player.name, you.name)
@@ -222,8 +138,7 @@ module CableClub
       scene.pbEndScreen
     }
     $player.party[index] = your_pkmn
-    Game.save
-    $player.register_online_trade
+    $stats.online_trade_count+=1
   end
 
   def self.choose_pokemon
@@ -231,30 +146,12 @@ module CableClub
     pbFadeOutIn(99999) {
       scene = PokemonParty_Scene.new
       screen = PokemonPartyScreen.new(scene, $player.party)
-      screen.pbStartScene(_INTL("Elige un Pokémon para intercambiar."), false)
-      loop do
-        pkmnid = screen.pbChoosePokemon
-        break if pkmnid < 0
-        pkmn = $player.party[pkmnid]
-        next if !pkmn
-        commands = []
-        cmdSelect = cmdSummary = -1
-        commands[cmdSelect = commands.length] = _INTL("Seleccionar")
-        commands[cmdSummary = commands.length] = _INTL("Ver datos")
-        commands[commands.length] = _INTL("Cancelar")
-        command = scene.pbShowCommands(_INTL("¿Qué hacer con {1}?", pkmn.name), commands)
-        if command == cmdSelect
-          chosen = pkmnid
-          break
-        elsif command == cmdSummary
-          scene.pbSummary(pkmnid, true)
-        end
-      end
+      screen.pbStartScene(_INTL("Choose a Pokémon."), false)
+      chosen = screen.pbChoosePokemon
       screen.pbEndScene
     }
     return chosen
   end
-
   
   def self.choose_team(ruleset)
     team_order = nil
@@ -311,7 +208,6 @@ module CableClub
     end
     writer.int(pkmn.gender)
     writer.nil_or(:bool,pkmn.shiny?)
-    writer.nil_or(:bool,pkmn.super_shiny?) # super shiny
     writer.nil_or(:sym, pkmn.ability_id)
     writer.nil_or(:int, pkmn.ability_index)
     writer.nil_or(:sym, pkmn.nature_id)
@@ -405,16 +301,6 @@ module CableClub
     if pkmn.fused
       write_pkmn(writer, pkmn.fused)
     end
-
-    if pkmn.hasMegaForm?
-      pkmn_aux = pkmn.dup
-      pkmn_aux.makeMega
-      pkmn.mega_ability = pkmn_aux.ability_id if pkmn_aux.ability_id
-      writer.nil_or(:sym, pkmn.mega_ability)
-      pkmn_aux.makeUnmega
-    else
-      writer.nil_or(:sym, nil)
-    end
   end
 
   def self.parse_party(record)
@@ -428,11 +314,6 @@ module CableClub
   def self.parse_pkmn(record)
     species = record.sym
     level = record.int
-    random = false
-    if defined?(RandomizedChallenge) && RandomizedChallenge.enabled?
-      random = true
-      RandomizedChallenge.pause_random_species
-    end
     pkmn = Pokemon.new(species, level, $player)
     pkmn.personalID = record.int
     pkmn.owner.id = record.int
@@ -461,15 +342,10 @@ module CableClub
         pkmn.register_mastered_move(record.sym)
       end
     end
-    pkmn.traded = true
     pkmn.gender = record.int
     pkmn.shiny = record.nil_or(:bool)
-    pkmn.super_shiny = record.nil_or(:bool) # super shiny
-    ability = record.nil_or(:sym)
-    pkmn.ability = ability
-    ability_index = record.nil_or(:int)
-    # pkmn.ability_index = nil #ability_index
-    pkmn.forced_ability = pkmn.ability if defined?(pkmn.forced_ability) && defined?(RandomizedChallenge) && RandomizedChallenge.random_abilities?
+    pkmn.ability = record.nil_or(:sym)
+    pkmn.ability_index = record.nil_or(:int)
     pkmn.nature = record.sym
     pkmn.nature_for_stats = record.nil_or(:sym)
     GameData::Stat.each_main do |s|
@@ -562,9 +438,7 @@ module CableClub
     if record.bool() # fused
       pkmn.fused = parse_pkmn(record)
     end
-    pkmn.mega_ability = record.nil_or(:sym)
     pkmn.calc_stats
-    RandomizedChallenge.resume_random_species if random && defined?(RandomizedChallenge)
     return pkmn
   end
   
@@ -628,20 +502,6 @@ module CableClub
         rule.addTeamRule(Kernel.const_get(clauseClass),*clause_args)
       end
     end
-
-    if record.respond_to?(:bool)
-      rule.setRandomBattle if record.bool
-      random_config = {
-        allow_mega:             record.bool,
-        allow_mega_item:        record.bool,
-        allow_singulars:        record.bool,
-        allow_major_legendaries:record.bool,
-        allow_minor_legendaries:record.bool,
-        allow_ultra_beasts:     record.bool,
-        allow_paradoxes:        record.bool
-      }
-      rule.set_random_battle_config(random_config)
-    end
     return [name,desc,rule]
   end
   
@@ -673,23 +533,12 @@ module CableClub
     rule.rules_hash[:team].each do |tr|
       writer.str(tr.join(";"))
     end
-    writer.bool(battle_rule[2].random_battle?)
-    # Ecribimos también la config del random
-    # Escribimos la configuración del combate aleatorio
-    random_config = battle_rule[2].random_config || {}
-    writer.bool(random_config[:allow_mega])
-    writer.bool(random_config[:allow_mega_item])
-    writer.bool(random_config[:allow_singulars])
-    writer.bool(random_config[:allow_major_legendaries])
-    writer.bool(random_config[:allow_minor_legendaries])
-    writer.bool(random_config[:allow_ultra_beasts])
-    writer.bool(random_config[:allow_paradoxes])
   end
   
   def self.get_server_info
     ret = [HOST,PORT]
-    if FileTest.exist?(File.join("Data","serverinfo.ini"))
-      File.foreach(File.join("Data","serverinfo.ini")) do |line|
+    if safeExists?("serverinfo.ini")
+      File.foreach("serverinfo.ini") do |line|
         case line
         when /^\s*[Hh][Oo][Ss][Tt]\s*=\s*(.+)$/
           ret[0] = $1 if !nil_or_empty?($1)
@@ -744,135 +593,4 @@ module CableClub
     end
     return ret
   end
-
-
-  def self.transfer_to_battle_room
-    return false if !$player.connecting_online?
-
-    # Seteamos el sprite del rival en base a su trainertpe
-    case $partner_online[1]
-    when :POKEMONTRAINER_RojoNeutro
-      $game_variables[77] = 0
-    when :POKEMONTRAINER_RojoArio
-      $game_variables[77] = 1
-    when :POKEMONTRAINER_RojoNegro
-      $game_variables[77] = 2
-    when :POKEMONTRAINER_HojaNeutra
-      $game_variables[77] = 3
-    when :POKEMONTRAINER_HojaAria
-      $game_variables[77] = 4
-    when :POKEMONTRAINER_HojaNegra
-      $game_variables[77] = 5
-    when :POKEMONTRAINER_Yellow
-      $game_variables[77] = 6
-    else
-      $game_variables[77] = 0
-    end
-
-    map_id = 218  # cambia esto por el ID real del mapa del combate
-    x = 50
-    y = 25
-    pbFadeOutIn(99999){
-      $game_temp.player_new_map_id    = 218
-      $game_temp.player_new_x         = 9
-      $game_temp.player_new_y         = 18
-      $game_temp.player_new_direction = 8
-      pbDismountBike
-      $scene.transfer_player
-      $game_map.autoplay
-      $game_map.refresh
-    }
-    pbWait(1)
-    # Hacer que el jugador dé tres pasos hacia adelante.
-    3.times {$game_player.move_up
-      while $game_player.moving?
-        Graphics.update
-        Input.update
-        pbUpdateSceneMap
-      end  
-    }
-    pbWait(1)
-    $game_map.start_scroll(8, 3, 2)
-    loop do
-      Graphics.update
-      Input.update
-      pbUpdateSceneMap
-      break if !$game_map.scrolling?
-    end
-    pbWait(2)
-    pbMessage(_INTL("¡Comienza el combate contra {1}! ¡Adelante!",$partner_online[0]))
-    pbWait(1)
-    # pbCameraReset
-
-    # Activamos el SWITCH de estar en combate.
-    $game_switches[SWITCH_ONLINE_COMBATE] = true
-    $game_switches[SWITCH_ONLINE_INTERCAMBIO] = false
-  end
-
-
-
-
-  def self.transfer_to_trade_room
-    return false if !$player.connecting_online?
-
-    # Seteamos el sprite del rival en base a su trainertpe
-    echoln $partner_online
-    case $partner_online[1]
-    when :POKEMONTRAINER_RojoNeutro
-      $game_variables[77] = 0
-    when :POKEMONTRAINER_RojoArio
-      $game_variables[77] = 1
-    when :POKEMONTRAINER_RojoNegro
-      $game_variables[77] = 2
-    when :POKEMONTRAINER_HojaNeutra
-      $game_variables[77] = 3
-    when :POKEMONTRAINER_HojaAria
-      $game_variables[77] = 4
-    when :POKEMONTRAINER_HojaNegra
-      $game_variables[77] = 5
-    when :POKEMONTRAINER_Yellow
-      $game_variables[77] = 6
-    else
-      $game_variables[77] = 0
-    end
-    
-    map_id = 218  # cambia esto por el ID real del mapa del combate
-    x = 50
-    y = 25
-    pbFadeOutIn(99999){
-      $game_temp.player_new_map_id    = 218
-      $game_temp.player_new_x         = 31
-      $game_temp.player_new_y         = 12
-      $game_temp.player_new_direction = 8
-      pbDismountBike
-      $scene.transfer_player
-      $game_map.autoplay
-      $game_map.refresh
-    }
-    pbWait(1)
-    # Hacer que el jugador dé cuatro pasos hacia adelante.
-    4.times {$game_player.move_up
-      while $game_player.moving?
-        Graphics.update
-        Input.update
-        pbUpdateSceneMap
-      end
-    }
-    pbWait(0.6)
-    # Encendemos la pantalla del PC.
-    $game_switches[ENCENDER_PC_ONLINE] = true
-    Graphics.update
-    Input.update
-    pbUpdateSceneMap
-    $game_map.need_refresh = true
-
-    pbWait(0.6)
-    pbMessage(_INTL("¡Comienza el intercambio con {1}!", $partner_online[0]))
-    pbWait(1)
-
-    # Activamos el SWITCH de estar en combate.
-    $game_switches[SWITCH_ONLINE_INTERCAMBIO] = true
-    $game_switches[SWITCH_ONLINE_COMBATE] = false
-  end
-
 end
