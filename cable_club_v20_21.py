@@ -22,8 +22,8 @@ RULES_REFRESH_RATE = 60
 
 GAME_VERSION = StrictVersion("1.0.0")
 
-POKEMON_MAX_NAME_SIZE = 10
-PLAYER_MAX_NAME_SIZE = 10
+POKEMON_MAX_NAME_SIZE = 20
+PLAYER_MAX_NAME_SIZE = 20
 MAXIMUM_LEVEL = 100
 IV_STAT_LIMIT = 31
 EV_LIMIT = 510
@@ -353,7 +353,6 @@ def make_party_validator(pbs_dir):
 
     def validate_party(record):
         errors = []
-        errors2 = []
         try:
             for _ in range(record.int()):
                 def validate_pokemon():
@@ -543,7 +542,7 @@ def make_party_validator(pbs_dir):
             errors.append(str(e))
         if errors: logging.debug('Errors: %s', errors)
         logging.debug('--END PARTY VALIDATION--')
-        return not errors2
+        return not errors
         
         
 

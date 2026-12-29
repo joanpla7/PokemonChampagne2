@@ -178,3 +178,347 @@
 2026-12-29 17:22:34,050: INFO: ---------------
 2026-12-29 17:22:34,155: INFO: Refreshing Rules due to changes
 2026-12-29 17:22:34,156: INFO: Started Server on 0.0.0.0:25565
+2026-12-29 17:22:52,579: INFO: 100.72.143.30:64898/connecting: connect
+2026-12-29 17:22:52,581: DEBUG: 100.72.143.30:64898/connecting: Trainer Plakemon, id 13637 (0x4e603545) -> Searching 13637
+2026-12-29 17:22:52,581: DEBUG: Species: BANETTE
+2026-12-29 17:22:52,581: DEBUG: invalid owner name: Don Prodigio
+2026-12-29 17:22:52,581: DEBUG: invalid move id: LEAFTORNADO
+2026-12-29 17:22:52,581: DEBUG: invalid move id: NOBLEROAR
+2026-12-29 17:22:52,581: DEBUG: invalid move id: HEALBELL
+2026-12-29 17:22:52,581: DEBUG: invalid move id: CONSTRICT
+2026-12-29 17:22:52,581: DEBUG: invalid first move id: LEAFTORNADO
+2026-12-29 17:22:52,581: DEBUG: invalid first move id: NOBLEROAR
+2026-12-29 17:22:52,581: DEBUG: invalid first move id: HEALBELL
+2026-12-29 17:22:52,581: DEBUG: invalid first move id: CONSTRICT
+2026-12-29 17:22:52,582: DEBUG: -------
+2026-12-29 17:22:52,582: DEBUG: Errors: ['invalid owner name', 'invalid move', 'invalid move', 'invalid move', 'invalid move', 'invalid first move', 'invalid first move', 'invalid first move', 'invalid first move']
+2026-12-29 17:22:52,582: DEBUG: --END PARTY VALIDATION--
+2026-12-29 17:23:07,017: INFO: 100.72.143.30:64898/finding: disconnected (client disconnected)
+2026-12-29 17:27:26,341: INFO: 100.72.143.30:52560/connecting: connect
+2026-12-29 17:27:26,344: DEBUG: 100.72.143.30:52560/connecting: Trainer Plakemon, id 13637 (0x4e603545) -> Searching 2401
+2026-12-29 17:27:26,344: DEBUG: Species: ANNIHILAPE
+2026-12-29 17:27:26,344: DEBUG: invalid first move id: GEARUP
+2026-12-29 17:27:26,344: DEBUG: invalid first move id: STRENGTHSAP
+2026-12-29 17:27:26,344: DEBUG: invalid first move id: AMNESIA
+2026-12-29 17:27:26,344: DEBUG: -------
+2026-12-29 17:27:26,344: DEBUG: Species: DARMANITAN
+2026-12-29 17:27:26,344: DEBUG: invalid move id: PSYSHOCK
+2026-12-29 17:27:26,344: DEBUG: invalid move id: FREEZYFROST
+2026-12-29 17:27:26,344: DEBUG: invalid move id: ROOST
+2026-12-29 17:27:26,344: DEBUG: invalid first move id: BLASTBURN
+2026-12-29 17:27:26,345: DEBUG: invalid first move id: GRAVITY
+2026-12-29 17:27:26,345: DEBUG: invalid first move id: SPORE
+2026-12-29 17:27:26,345: DEBUG: invalid first move id: SHADOWSNEAK
+2026-12-29 17:27:26,345: DEBUG: -------
+2026-12-29 17:27:26,345: DEBUG: Species: BARRASKEWDA
+2026-12-29 17:27:26,345: DEBUG: invalid move id: ICESPINNER
+2026-12-29 17:27:26,345: DEBUG: invalid move id: WILDCHARGE
+2026-12-29 17:27:26,345: DEBUG: invalid move id: SHIFTGEAR
+2026-12-29 17:27:26,345: DEBUG: invalid first move id: BULLETSEED
+2026-12-29 17:27:26,345: DEBUG: invalid first move id: METRONOME
+2026-12-29 17:27:26,345: DEBUG: invalid first move id: NATUREPOWER
+2026-12-29 17:27:26,345: DEBUG: invalid first move id: FAKEOUT
+2026-12-29 17:27:26,345: DEBUG: -------
+2026-12-29 17:27:26,345: DEBUG: Species: KINGAMBIT
+2026-12-29 17:27:26,345: DEBUG: invalid move id: RECOVER
+2026-12-29 17:27:26,345: DEBUG: invalid first move id: TRIPLEAXEL
+2026-12-29 17:27:26,345: DEBUG: invalid first move id: GRASSYTERRAIN
+2026-12-29 17:27:26,345: DEBUG: invalid first move id: ABSORB
+2026-12-29 17:27:26,345: DEBUG: invalid first move id: GUARDSPLIT
+2026-12-29 17:27:26,345: DEBUG: -------
+2026-12-29 17:27:26,345: DEBUG: Species: TYPHLOSION
+2026-12-29 17:27:26,345: DEBUG: invalid move id: POWERGEM
+2026-12-29 17:27:26,345: DEBUG: invalid first move id: CHILLYRECEPTION
+2026-12-29 17:27:26,345: DEBUG: invalid first move id: ENTRAINMENT
+2026-12-29 17:27:26,345: DEBUG: invalid first move id: CONFUSION
+2026-12-29 17:27:26,345: DEBUG: invalid first move id: BUGBITE
+2026-12-29 17:27:26,345: DEBUG: invalid name: ASALTACUNAS
+2026-12-29 17:27:26,345: DEBUG: -------
+2026-12-29 17:27:26,345: DEBUG: Species: SKARMORY
+2026-12-29 17:27:26,345: DEBUG: invalid move id: SACREDSWORD
+2026-12-29 17:27:26,345: DEBUG: invalid move id: TROPKICK
+2026-12-29 17:27:26,345: DEBUG: invalid move id: DRAGONASCENT
+2026-12-29 17:27:26,345: DEBUG: invalid move id: IRONTAIL
+2026-12-29 17:27:26,345: DEBUG: invalid first move id: SACREDSWORD
+2026-12-29 17:27:26,345: DEBUG: invalid first move id: MYSTICALFIRE
+2026-12-29 17:27:26,345: DEBUG: invalid first move id: GLACIATE
+2026-12-29 17:27:26,345: DEBUG: -------
+2026-12-29 17:27:26,345: DEBUG: Errors: ['invalid first move', 'invalid first move', 'invalid first move', 'invalid move', 'invalid move', 'invalid move', 'invalid first move', 'invalid first move', 'invalid first move', 'invalid first move', 'invalid move', 'invalid move', 'invalid move', 'invalid first move', 'invalid first move', 'invalid first move', 'invalid first move', 'invalid move', 'invalid first move', 'invalid first move', 'invalid first move', 'invalid first move', 'invalid move', 'invalid first move', 'invalid first move', 'invalid first move', 'invalid first move', 'invalid name', 'invalid move', 'invalid move', 'invalid move', 'invalid move', 'invalid first move', 'invalid first move', 'invalid first move']
+2026-12-29 17:27:26,345: DEBUG: --END PARTY VALIDATION--
+2026-12-29 17:27:35,326: INFO: 100.83.149.60:63807/connecting: connect
+2026-12-29 17:27:35,327: DEBUG: 100.83.149.60:63807/connecting: Trainer LIA SIKORA, id 2401 (0xff010961) -> Searching 13637
+2026-12-29 17:27:35,327: DEBUG: Species: SNORLAX
+2026-12-29 17:27:35,327: DEBUG: invalid move id: SOFTBOILED
+2026-12-29 17:27:35,327: DEBUG: invalid first move id: ASTONISH
+2026-12-29 17:27:35,327: DEBUG: invalid first move id: GRUDGE
+2026-12-29 17:27:35,327: DEBUG: invalid first move id: LEAFBLADE
+2026-12-29 17:27:35,327: DEBUG: invalid first move id: RISINGVOLTAGE
+2026-12-29 17:27:35,327: DEBUG: invalid name: MARINA PROS
+2026-12-29 17:27:35,327: DEBUG: -------
+2026-12-29 17:27:35,327: DEBUG: Species: SCYTHER
+2026-12-29 17:27:35,327: DEBUG: invalid owner name: Don Prodigio
+2026-12-29 17:27:35,327: DEBUG: invalid move id: IRONHEAD
+2026-12-29 17:27:35,327: DEBUG: invalid move id: LIQUIDATION
+2026-12-29 17:27:35,327: DEBUG: invalid first move id: CHILLYRECEPTION
+2026-12-29 17:27:35,327: DEBUG: invalid first move id: TELEKINESIS
+2026-12-29 17:27:35,327: DEBUG: invalid first move id: REFLECTTYPE
+2026-12-29 17:27:35,327: DEBUG: invalid first move id: HOLDBACK
+2026-12-29 17:27:35,327: DEBUG: -------
+2026-12-29 17:27:35,327: DEBUG: Errors: ['invalid move', 'invalid first move', 'invalid first move', 'invalid first move', 'invalid first move', 'invalid name', 'invalid owner name', 'invalid move', 'invalid move', 'invalid first move', 'invalid first move', 'invalid first move', 'invalid first move']
+2026-12-29 17:27:35,327: DEBUG: --END PARTY VALIDATION--
+2026-12-29 17:27:35,327: INFO: 100.72.143.30:52560/connected: connected to 100.83.149.60:63807/connected
+2026-12-29 17:27:35,327: INFO: 100.83.149.60:63807/connected: connected to 100.72.143.30:52560/connected
+2026-12-29 17:28:20,530: INFO: 100.83.149.60:63807/connected: disconnected (client disconnected)
+2026-12-29 17:28:20,530: INFO: 100.72.143.30:52560/connected: disconnected (peer disconnected)
+2026-12-29 17:29:46,287: INFO: 100.72.143.30:50004/connecting: connect
+2026-12-29 17:29:46,293: DEBUG: 100.72.143.30:50004/connecting: Trainer Plakemon, id 13637 (0x4e603545) -> Searching 13637
+2026-12-29 17:29:46,293: DEBUG: Species: ANNIHILAPE
+2026-12-29 17:29:46,293: DEBUG: invalid first move id: GEARUP
+2026-12-29 17:29:46,293: DEBUG: invalid first move id: STRENGTHSAP
+2026-12-29 17:29:46,293: DEBUG: invalid first move id: AMNESIA
+2026-12-29 17:29:46,293: DEBUG: -------
+2026-12-29 17:29:46,293: DEBUG: Species: DARMANITAN
+2026-12-29 17:29:46,293: DEBUG: invalid move id: PSYSHOCK
+2026-12-29 17:29:46,293: DEBUG: invalid move id: FREEZYFROST
+2026-12-29 17:29:46,293: DEBUG: invalid move id: ROOST
+2026-12-29 17:29:46,293: DEBUG: invalid first move id: BLASTBURN
+2026-12-29 17:29:46,293: DEBUG: invalid first move id: GRAVITY
+2026-12-29 17:29:46,293: DEBUG: invalid first move id: SPORE
+2026-12-29 17:29:46,293: DEBUG: invalid first move id: SHADOWSNEAK
+2026-12-29 17:29:46,293: DEBUG: -------
+2026-12-29 17:29:46,293: DEBUG: Species: BARRASKEWDA
+2026-12-29 17:29:46,293: DEBUG: invalid move id: ICESPINNER
+2026-12-29 17:29:46,293: DEBUG: invalid move id: WILDCHARGE
+2026-12-29 17:29:46,293: DEBUG: invalid move id: SHIFTGEAR
+2026-12-29 17:29:46,293: DEBUG: invalid first move id: BULLETSEED
+2026-12-29 17:29:46,293: DEBUG: invalid first move id: METRONOME
+2026-12-29 17:29:46,293: DEBUG: invalid first move id: NATUREPOWER
+2026-12-29 17:29:46,293: DEBUG: invalid first move id: FAKEOUT
+2026-12-29 17:29:46,293: DEBUG: -------
+2026-12-29 17:29:46,293: DEBUG: Species: KINGAMBIT
+2026-12-29 17:29:46,293: DEBUG: invalid move id: RECOVER
+2026-12-29 17:29:46,293: DEBUG: invalid first move id: TRIPLEAXEL
+2026-12-29 17:29:46,293: DEBUG: invalid first move id: GRASSYTERRAIN
+2026-12-29 17:29:46,293: DEBUG: invalid first move id: ABSORB
+2026-12-29 17:29:46,293: DEBUG: invalid first move id: GUARDSPLIT
+2026-12-29 17:29:46,293: DEBUG: -------
+2026-12-29 17:29:46,293: DEBUG: Species: TYPHLOSION
+2026-12-29 17:29:46,293: DEBUG: invalid move id: POWERGEM
+2026-12-29 17:29:46,293: DEBUG: invalid first move id: CHILLYRECEPTION
+2026-12-29 17:29:46,293: DEBUG: invalid first move id: ENTRAINMENT
+2026-12-29 17:29:46,293: DEBUG: invalid first move id: CONFUSION
+2026-12-29 17:29:46,293: DEBUG: invalid first move id: BUGBITE
+2026-12-29 17:29:46,293: DEBUG: invalid name: ASALTACUNAS
+2026-12-29 17:29:46,293: DEBUG: -------
+2026-12-29 17:29:46,293: DEBUG: Species: SKARMORY
+2026-12-29 17:29:46,293: DEBUG: invalid move id: SACREDSWORD
+2026-12-29 17:29:46,293: DEBUG: invalid move id: TROPKICK
+2026-12-29 17:29:46,293: DEBUG: invalid move id: DRAGONASCENT
+2026-12-29 17:29:46,293: DEBUG: invalid move id: IRONTAIL
+2026-12-29 17:29:46,293: DEBUG: invalid first move id: SACREDSWORD
+2026-12-29 17:29:46,293: DEBUG: invalid first move id: MYSTICALFIRE
+2026-12-29 17:29:46,293: DEBUG: invalid first move id: GLACIATE
+2026-12-29 17:29:46,293: DEBUG: -------
+2026-12-29 17:29:46,293: DEBUG: Errors: ['invalid first move', 'invalid first move', 'invalid first move', 'invalid move', 'invalid move', 'invalid move', 'invalid first move', 'invalid first move', 'invalid first move', 'invalid first move', 'invalid move', 'invalid move', 'invalid move', 'invalid first move', 'invalid first move', 'invalid first move', 'invalid first move', 'invalid move', 'invalid first move', 'invalid first move', 'invalid first move', 'invalid first move', 'invalid move', 'invalid first move', 'invalid first move', 'invalid first move', 'invalid first move', 'invalid name', 'invalid move', 'invalid move', 'invalid move', 'invalid move', 'invalid first move', 'invalid first move', 'invalid first move']
+2026-12-29 17:29:46,293: DEBUG: --END PARTY VALIDATION--
+2026-12-29 17:29:48,821: INFO: 100.72.143.30:50005/connecting: connect
+2026-12-29 17:29:48,826: DEBUG: 100.72.143.30:50005/connecting: Trainer Plakemon, id 13637 (0x4e603545) -> Searching 13637
+2026-12-29 17:29:48,826: DEBUG: Species: ANNIHILAPE
+2026-12-29 17:29:48,826: DEBUG: invalid first move id: GEARUP
+2026-12-29 17:29:48,826: DEBUG: invalid first move id: STRENGTHSAP
+2026-12-29 17:29:48,826: DEBUG: invalid first move id: AMNESIA
+2026-12-29 17:29:48,826: DEBUG: -------
+2026-12-29 17:29:48,826: DEBUG: Species: DARMANITAN
+2026-12-29 17:29:48,826: DEBUG: invalid move id: PSYSHOCK
+2026-12-29 17:29:48,826: DEBUG: invalid move id: FREEZYFROST
+2026-12-29 17:29:48,826: DEBUG: invalid move id: ROOST
+2026-12-29 17:29:48,826: DEBUG: invalid first move id: BLASTBURN
+2026-12-29 17:29:48,826: DEBUG: invalid first move id: GRAVITY
+2026-12-29 17:29:48,827: DEBUG: invalid first move id: SPORE
+2026-12-29 17:29:48,827: DEBUG: invalid first move id: SHADOWSNEAK
+2026-12-29 17:29:48,827: DEBUG: -------
+2026-12-29 17:29:48,827: DEBUG: Species: BARRASKEWDA
+2026-12-29 17:29:48,827: DEBUG: invalid move id: ICESPINNER
+2026-12-29 17:29:48,827: DEBUG: invalid move id: WILDCHARGE
+2026-12-29 17:29:48,827: DEBUG: invalid move id: SHIFTGEAR
+2026-12-29 17:29:48,827: DEBUG: invalid first move id: BULLETSEED
+2026-12-29 17:29:48,827: DEBUG: invalid first move id: METRONOME
+2026-12-29 17:29:48,827: DEBUG: invalid first move id: NATUREPOWER
+2026-12-29 17:29:48,827: DEBUG: invalid first move id: FAKEOUT
+2026-12-29 17:29:48,827: DEBUG: -------
+2026-12-29 17:29:48,827: DEBUG: Species: KINGAMBIT
+2026-12-29 17:29:48,827: DEBUG: invalid move id: RECOVER
+2026-12-29 17:29:48,827: DEBUG: invalid first move id: TRIPLEAXEL
+2026-12-29 17:29:48,827: DEBUG: invalid first move id: GRASSYTERRAIN
+2026-12-29 17:29:48,827: DEBUG: invalid first move id: ABSORB
+2026-12-29 17:29:48,827: DEBUG: invalid first move id: GUARDSPLIT
+2026-12-29 17:29:48,827: DEBUG: -------
+2026-12-29 17:29:48,827: DEBUG: Species: TYPHLOSION
+2026-12-29 17:29:48,827: DEBUG: invalid move id: POWERGEM
+2026-12-29 17:29:48,827: DEBUG: invalid first move id: CHILLYRECEPTION
+2026-12-29 17:29:48,827: DEBUG: invalid first move id: ENTRAINMENT
+2026-12-29 17:29:48,827: DEBUG: invalid first move id: CONFUSION
+2026-12-29 17:29:48,827: DEBUG: invalid first move id: BUGBITE
+2026-12-29 17:29:48,827: DEBUG: invalid name: ASALTACUNAS
+2026-12-29 17:29:48,827: DEBUG: -------
+2026-12-29 17:29:48,827: DEBUG: Species: SKARMORY
+2026-12-29 17:29:48,827: DEBUG: invalid move id: SACREDSWORD
+2026-12-29 17:29:48,827: DEBUG: invalid move id: TROPKICK
+2026-12-29 17:29:48,827: DEBUG: invalid move id: DRAGONASCENT
+2026-12-29 17:29:48,827: DEBUG: invalid move id: IRONTAIL
+2026-12-29 17:29:48,827: DEBUG: invalid first move id: SACREDSWORD
+2026-12-29 17:29:48,827: DEBUG: invalid first move id: MYSTICALFIRE
+2026-12-29 17:29:48,827: DEBUG: invalid first move id: GLACIATE
+2026-12-29 17:29:48,827: DEBUG: -------
+2026-12-29 17:29:48,827: DEBUG: Errors: ['invalid first move', 'invalid first move', 'invalid first move', 'invalid move', 'invalid move', 'invalid move', 'invalid first move', 'invalid first move', 'invalid first move', 'invalid first move', 'invalid move', 'invalid move', 'invalid move', 'invalid first move', 'invalid first move', 'invalid first move', 'invalid first move', 'invalid move', 'invalid first move', 'invalid first move', 'invalid first move', 'invalid first move', 'invalid move', 'invalid first move', 'invalid first move', 'invalid first move', 'invalid first move', 'invalid name', 'invalid move', 'invalid move', 'invalid move', 'invalid move', 'invalid first move', 'invalid first move', 'invalid first move']
+2026-12-29 17:29:48,827: DEBUG: --END PARTY VALIDATION--
+2026-12-29 17:29:48,827: INFO: 100.72.143.30:50004/connected: connected to 100.72.143.30:50005/connected
+2026-12-29 17:29:48,827: INFO: 100.72.143.30:50005/connected: connected to 100.72.143.30:50004/connected
+2026-12-29 17:30:18,366: INFO: 100.72.143.30:50004/connected: disconnected (client disconnected)
+2026-12-29 17:30:18,366: INFO: 100.72.143.30:50005/connected: disconnected (peer disconnected)
+2026-12-29 17:30:25,434: INFO: Stopping Server
+2026-12-29 22:29:14,446: INFO: ---------------
+2026-12-29 22:29:14,551: INFO: Refreshing Rules due to changes
+2026-12-29 22:29:14,552: INFO: Started Server on 0.0.0.0:25565
+2026-12-29 22:29:26,623: INFO: 100.72.143.30:58334/connecting: connect
+2026-12-29 22:29:48,480: INFO: 100.72.143.30:58337/connecting: connect
+2026-12-29 22:29:48,486: INFO: 100.72.143.30:58334/connected: connected to 100.72.143.30:58337/connected
+2026-12-29 22:29:48,486: INFO: 100.72.143.30:58337/connected: connected to 100.72.143.30:58334/connected
+2026-12-29 22:29:58,696: INFO: 100.72.143.30:58337/connected: disconnected (client disconnected)
+2026-12-29 22:29:58,696: INFO: 100.72.143.30:58334/connected: disconnected (peer disconnected)
+2026-12-29 22:30:08,390: INFO: 100.72.143.30:58348/connecting: connect
+2026-12-29 22:30:08,397: INFO: Refreshing Rules due to changes
+2026-12-29 22:30:11,425: INFO: 100.72.143.30:58349/connecting: connect
+2026-12-29 22:30:11,430: INFO: 100.72.143.30:58348/connected: connected to 100.72.143.30:58349/connected
+2026-12-29 22:30:11,430: INFO: 100.72.143.30:58349/connected: connected to 100.72.143.30:58348/connected
+2026-12-29 22:31:47,494: INFO: 100.72.143.30:58349/connected: disconnected (client disconnected)
+2026-12-29 22:31:47,494: INFO: 100.72.143.30:58348/connected: disconnected (peer disconnected)
+2026-12-29 22:57:32,638: INFO: 100.72.143.30:65340/connecting: connect
+2026-12-29 22:57:33,243: INFO: 100.102.244.14:49489/connecting: connect
+2026-12-29 22:57:33,244: INFO: 100.72.143.30:65340/connected: connected to 100.102.244.14:49489/connected
+2026-12-29 22:57:33,245: INFO: 100.102.244.14:49489/connected: connected to 100.72.143.30:65340/connected
+2026-12-29 22:58:07,062: INFO: 100.82.67.106:64022/connecting: connect
+2026-12-29 22:58:09,125: INFO: 100.83.149.60:53726/connecting: connect
+2026-12-29 22:58:09,126: INFO: 100.82.67.106:64022/connected: connected to 100.83.149.60:53726/connected
+2026-12-29 22:58:09,126: INFO: 100.83.149.60:53726/connected: connected to 100.82.67.106:64022/connected
+2026-12-29 23:01:29,792: INFO: 100.72.143.30:65340/connected: disconnected (unknown error)
+2026-12-29 23:01:29,792: INFO: 100.102.244.14:49489/connected: disconnected (peer disconnected)
+2026-12-29 23:01:37,498: INFO: 100.82.67.106:64022/connected: disconnected (client disconnected)
+2026-12-29 23:01:37,498: INFO: 100.83.149.60:53726/connected: disconnected (peer disconnected)
+2026-12-29 23:04:53,102: INFO: Stopping Server
+2026-12-29 23:04:55,131: INFO: ---------------
+2026-12-29 23:04:55,228: INFO: Refreshing Rules due to changes
+2026-12-29 23:04:55,228: INFO: Started Server on 0.0.0.0:25565
+2026-12-29 23:05:36,661: INFO: 100.72.143.30:64493/connecting: connect
+2026-12-29 23:05:36,664: DEBUG: 100.72.143.30:64493/connecting: Trainer Plakemon, id 13637 (0x4e603545) -> Searching 13637
+2026-12-29 23:05:36,664: DEBUG: Species: TOGEKISS
+2026-12-29 23:05:36,664: DEBUG: invalid move id: TOXICSPIKES
+2026-12-29 23:05:36,664: DEBUG: invalid move id: THUNDERBOLT
+2026-12-29 23:05:36,664: DEBUG: invalid move id: PARTINGSHOT
+2026-12-29 23:05:36,664: DEBUG: invalid move id: ALLURINGVOICE
+2026-12-29 23:05:36,664: DEBUG: invalid first move id: ICESHARD
+2026-12-29 23:05:36,664: DEBUG: invalid first move id: MUDSPORT
+2026-12-29 23:05:36,664: DEBUG: invalid first move id: ICEBALL
+2026-12-29 23:05:36,664: DEBUG: invalid first move id: AROMATHERAPY
+2026-12-29 23:05:36,664: DEBUG: -------
+2026-12-29 23:05:36,664: DEBUG: Species: ANNIHILAPE
+2026-12-29 23:05:36,664: DEBUG: invalid first move id: GEARUP
+2026-12-29 23:05:36,664: DEBUG: invalid first move id: STRENGTHSAP
+2026-12-29 23:05:36,664: DEBUG: invalid first move id: AMNESIA
+2026-12-29 23:05:36,664: DEBUG: -------
+2026-12-29 23:05:36,664: DEBUG: Species: SKARMORY
+2026-12-29 23:05:36,664: DEBUG: invalid move id: SACREDSWORD
+2026-12-29 23:05:36,665: DEBUG: invalid move id: TROPKICK
+2026-12-29 23:05:36,665: DEBUG: invalid move id: DRAGONASCENT
+2026-12-29 23:05:36,665: DEBUG: invalid move id: IRONTAIL
+2026-12-29 23:05:36,665: DEBUG: invalid first move id: SACREDSWORD
+2026-12-29 23:05:36,665: DEBUG: invalid first move id: MYSTICALFIRE
+2026-12-29 23:05:36,665: DEBUG: invalid first move id: GLACIATE
+2026-12-29 23:05:36,665: DEBUG: -------
+2026-12-29 23:05:36,665: DEBUG: Species: DARMANITAN
+2026-12-29 23:05:36,665: DEBUG: invalid move id: PSYSHOCK
+2026-12-29 23:05:36,665: DEBUG: invalid move id: FREEZYFROST
+2026-12-29 23:05:36,665: DEBUG: invalid move id: ROOST
+2026-12-29 23:05:36,665: DEBUG: invalid first move id: BLASTBURN
+2026-12-29 23:05:36,665: DEBUG: invalid first move id: GRAVITY
+2026-12-29 23:05:36,665: DEBUG: invalid first move id: SPORE
+2026-12-29 23:05:36,665: DEBUG: invalid first move id: SHADOWSNEAK
+2026-12-29 23:05:36,665: DEBUG: -------
+2026-12-29 23:05:36,665: DEBUG: Species: KINGAMBIT
+2026-12-29 23:05:36,665: DEBUG: invalid move id: RECOVER
+2026-12-29 23:05:36,665: DEBUG: invalid first move id: TRIPLEAXEL
+2026-12-29 23:05:36,665: DEBUG: invalid first move id: GRASSYTERRAIN
+2026-12-29 23:05:36,665: DEBUG: invalid first move id: ABSORB
+2026-12-29 23:05:36,665: DEBUG: invalid first move id: GUARDSPLIT
+2026-12-29 23:05:36,665: DEBUG: -------
+2026-12-29 23:05:36,665: DEBUG: Species: TYPHLOSION
+2026-12-29 23:05:36,665: DEBUG: invalid move id: POWERGEM
+2026-12-29 23:05:36,665: DEBUG: invalid first move id: CHILLYRECEPTION
+2026-12-29 23:05:36,665: DEBUG: invalid first move id: ENTRAINMENT
+2026-12-29 23:05:36,665: DEBUG: invalid first move id: CONFUSION
+2026-12-29 23:05:36,665: DEBUG: invalid first move id: BUGBITE
+2026-12-29 23:05:36,665: DEBUG: invalid name: ASALTACUNAS
+2026-12-29 23:05:36,665: DEBUG: -------
+2026-12-29 23:05:36,665: DEBUG: Errors: ['invalid move', 'invalid move', 'invalid move', 'invalid move', 'invalid first move', 'invalid first move', 'invalid first move', 'invalid first move', 'invalid first move', 'invalid first move', 'invalid first move', 'invalid move', 'invalid move', 'invalid move', 'invalid move', 'invalid first move', 'invalid first move', 'invalid first move', 'invalid move', 'invalid move', 'invalid move', 'invalid first move', 'invalid first move', 'invalid first move', 'invalid first move', 'invalid move', 'invalid first move', 'invalid first move', 'invalid first move', 'invalid first move', 'invalid move', 'invalid first move', 'invalid first move', 'invalid first move', 'invalid first move', 'invalid name']
+2026-12-29 23:05:36,665: DEBUG: --END PARTY VALIDATION--
+2026-12-29 23:05:36,665: INFO: 100.72.143.30:64493/connecting: disconnected (invalid party)
+2026-12-29 23:10:52,551: INFO: Stopping Server
+2026-12-29 23:11:41,629: INFO: ---------------
+2026-12-29 23:11:41,725: INFO: Refreshing Rules due to changes
+2026-12-29 23:11:41,726: INFO: Started Server on 0.0.0.0:25565
+2026-12-29 23:12:10,993: INFO: 100.72.143.30:56015/connecting: connect
+2026-12-29 23:12:10,997: DEBUG: 100.72.143.30:56015/connecting: Trainer Plakemon, id 13637 (0x4e603545) -> Searching 13637
+2026-12-29 23:12:10,997: DEBUG: Species: TOGEKISS
+2026-12-29 23:12:10,997: DEBUG: invalid move id: TOXICSPIKES
+2026-12-29 23:12:10,997: DEBUG: invalid move id: THUNDERBOLT
+2026-12-29 23:12:10,997: DEBUG: invalid move id: PARTINGSHOT
+2026-12-29 23:12:10,997: DEBUG: invalid move id: ALLURINGVOICE
+2026-12-29 23:12:10,997: DEBUG: invalid first move id: ICESHARD
+2026-12-29 23:12:10,997: DEBUG: invalid first move id: MUDSPORT
+2026-12-29 23:12:10,997: DEBUG: invalid first move id: ICEBALL
+2026-12-29 23:12:10,997: DEBUG: invalid first move id: AROMATHERAPY
+2026-12-29 23:12:10,997: DEBUG: -------
+2026-12-29 23:12:10,997: DEBUG: Species: ANNIHILAPE
+2026-12-29 23:12:10,997: DEBUG: invalid first move id: GEARUP
+2026-12-29 23:12:10,997: DEBUG: invalid first move id: STRENGTHSAP
+2026-12-29 23:12:10,998: DEBUG: invalid first move id: AMNESIA
+2026-12-29 23:12:10,998: DEBUG: -------
+2026-12-29 23:12:10,998: DEBUG: Species: SKARMORY
+2026-12-29 23:12:10,998: DEBUG: invalid move id: SACREDSWORD
+2026-12-29 23:12:10,998: DEBUG: invalid move id: TROPKICK
+2026-12-29 23:12:10,998: DEBUG: invalid move id: DRAGONASCENT
+2026-12-29 23:12:10,998: DEBUG: invalid move id: IRONTAIL
+2026-12-29 23:12:10,998: DEBUG: invalid first move id: SACREDSWORD
+2026-12-29 23:12:10,998: DEBUG: invalid first move id: MYSTICALFIRE
+2026-12-29 23:12:10,998: DEBUG: invalid first move id: GLACIATE
+2026-12-29 23:12:10,998: DEBUG: -------
+2026-12-29 23:12:10,998: DEBUG: Species: DARMANITAN
+2026-12-29 23:12:10,998: DEBUG: invalid move id: PSYSHOCK
+2026-12-29 23:12:10,998: DEBUG: invalid move id: FREEZYFROST
+2026-12-29 23:12:10,998: DEBUG: invalid move id: ROOST
+2026-12-29 23:12:10,998: DEBUG: invalid first move id: BLASTBURN
+2026-12-29 23:12:10,998: DEBUG: invalid first move id: GRAVITY
+2026-12-29 23:12:10,998: DEBUG: invalid first move id: SPORE
+2026-12-29 23:12:10,998: DEBUG: invalid first move id: SHADOWSNEAK
+2026-12-29 23:12:10,998: DEBUG: -------
+2026-12-29 23:12:10,998: DEBUG: Species: KINGAMBIT
+2026-12-29 23:12:10,998: DEBUG: invalid move id: RECOVER
+2026-12-29 23:12:10,998: DEBUG: invalid first move id: TRIPLEAXEL
+2026-12-29 23:12:10,998: DEBUG: invalid first move id: GRASSYTERRAIN
+2026-12-29 23:12:10,998: DEBUG: invalid first move id: ABSORB
+2026-12-29 23:12:10,998: DEBUG: invalid first move id: GUARDSPLIT
+2026-12-29 23:12:10,998: DEBUG: -------
+2026-12-29 23:12:10,998: DEBUG: Species: TYPHLOSION
+2026-12-29 23:12:10,998: DEBUG: invalid move id: POWERGEM
+2026-12-29 23:12:10,998: DEBUG: invalid first move id: CHILLYRECEPTION
+2026-12-29 23:12:10,998: DEBUG: invalid first move id: ENTRAINMENT
+2026-12-29 23:12:10,998: DEBUG: invalid first move id: CONFUSION
+2026-12-29 23:12:10,998: DEBUG: invalid first move id: BUGBITE
+2026-12-29 23:12:10,998: DEBUG: -------
+2026-12-29 23:12:10,998: DEBUG: Errors: ['invalid move', 'invalid move', 'invalid move', 'invalid move', 'invalid first move', 'invalid first move', 'invalid first move', 'invalid first move', 'invalid first move', 'invalid first move', 'invalid first move', 'invalid move', 'invalid move', 'invalid move', 'invalid move', 'invalid first move', 'invalid first move', 'invalid first move', 'invalid move', 'invalid move', 'invalid move', 'invalid first move', 'invalid first move', 'invalid first move', 'invalid first move', 'invalid move', 'invalid first move', 'invalid first move', 'invalid first move', 'invalid first move', 'invalid move', 'invalid first move', 'invalid first move', 'invalid first move', 'invalid first move']
+2026-12-29 23:12:10,998: DEBUG: --END PARTY VALIDATION--
+2026-12-29 23:12:10,998: INFO: 100.72.143.30:56015/connecting: disconnected (invalid party)
+2026-12-29 23:13:47,898: INFO: Stopping Server
+2026-12-29 23:13:55,618: INFO: ---------------
+2026-12-29 23:13:55,810: INFO: Refreshing Rules due to changes
+2026-12-29 23:13:55,811: INFO: Started Server on 0.0.0.0:25565

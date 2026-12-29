@@ -1,65 +1,65 @@
-GORDO (Garchomp) (M) @ Life Orb
-Ability: Supersweet Syrup
-Happiness: 75
+XD (Rhyperior) (M)
+Ability: Magician
+Level: 91
+Happiness: 87
 EVs: 1 HP / 1 Atk / 1 Def / 1 SpA / 1 SpD / 1 Spe
-IVs: 18 HP / 20 Atk / 18 Def / 18 SpA / 26 SpD / 11 Spe
-Timid Nature
-- Earthquake
-- Dragon Claw
-- Flip Turn
+IVs: 6 HP / 8 Atk / 11 Def / 15 SpA / 13 SpD / 23 Spe
+Quiet Nature
 - Strength
+- Earthquake
+- Octolock
+- Seed Bomb
 
-SARDINILLA (Barraskewda) (M) @ Booster Energy
-Ability: Quark Drive
-Shiny: Yes
-Happiness: 175
-EVs: 2 HP / 1 Atk / 5 Def / 2 SpA / 1 SpD / 2 Spe
-IVs: 4 HP / 25 Atk / 14 Def / 9 SpA / 14 SpD / 18 Spe
-Adamant Nature
-- Liquidation
-- Ice Spinner
-- Wild Charge
-- Shift Gear
-
-HITLER (Darmanitan) (M) @ Sitrus Berry
-Ability: Supreme Overlord
-Happiness: 75
-EVs: 1 HP / 1 Atk / 1 Def / 1 SpA / 1 SpD / 1 Spe
-IVs: 6 HP / 15 Atk / 7 Def / 6 SpA / 28 SpD / 5 Spe
-Bold Nature
-- Flamethrower
-- Psyshock
-- Freezy Frost
+JESSICA (Mandibuzz) (F)
+Ability: Stench
+EVs: 80 HP / 127 Atk / 53 Def / 75 SpA / 60 SpD / 53 Spe
+IVs: 10 HP / 24 Atk / 8 Def / 25 SpA / 31 SpD / 24 Spe
+Jolly Nature
+- Thunder Wave
 - Roost
+- U-turn
+- Kowtow Cleave
 
-LOLO (Skarmory) (M) @ Metal Coat
-Ability: Steely Spirit
-EVs: 48 HP / 105 Atk / 40 Def / 49 SpA / 49 SpD / 43 Spe
-IVs: 28 HP / 26 Atk / 28 Def / 30 SpA / 26 SpD / 14 Spe
-Gentle Nature
-- Sacred Sword
-- Trop Kick
-- Dragon Ascent
-- Iron Tail
-
-PEPIN (Annihilape) (M) @ Leftovers
-Ability: Quick Feet
-Happiness: 60
+GLORIA (Cetitan) (M)
+Ability: Symbiosis
+Happiness: 61
 EVs: 1 HP / 1 Atk / 1 Def / 1 SpA / 1 SpD / 1 Spe
-IVs: 22 HP / 17 Atk / 12 Def / 2 SpA / 25 SpD / 16 Spe
-Serious Nature
-- Drain Punch
-- Substitute
-- Bulk Up
-- Shadow Claw
+IVs: 26 HP / 12 Atk / 25 Def / 17 SpA / 30 SpD / 27 Spe
+Rash Nature
+- Toxic Spikes
+- Taunt
+- Roost
+- Ice Punch
 
-Kingambit (M) @ Focus Sash
-Ability: Tinted Lens
-Happiness: 58
+OPS (Vaporeon) (F)
+Ability: Heatproof
+Level: 62
+Happiness: 70
 EVs: 1 HP / 1 Atk / 1 Def / 1 SpA / 1 SpD / 1 Spe
-IVs: 15 HP / 26 Atk / 26 SpA / 29 SpD / 15 Spe
-Bashful Nature
-- Stealth Rock
-- Payback
-- Iron Head
-- Recover
+IVs: 25 HP / 9 Atk / 23 Def / 7 SpA / 25 SpD / 6 Spe
+Docile Nature
+- Scald
+- Swallow
+- Toxic Spikes
+- Octolock
+
+GRENIGGER (Greninja) (M)
+Ability: Drizzle
+Happiness: 187
+EVs: 2 HP / 1 Atk / 5 Def / 2 SpA / 1 SpD / 2 Spe
+IVs: 10 HP / 16 Atk / 17 Def / 15 SpA / 27 SpD / 13 Spe
+Jolly Nature
+- Surf
+- Dark Pulse
+- U-turn
+- Earth Power
+
+TORDERA (Togekiss) (M) @ Shell Bell
+Ability: Soul-Heart
+EVs: 11 HP / 28 Atk / 21 Def / 35 SpA / 11 SpD / 20 Spe
+IVs: 18 HP / 13 Atk / 11 Def / 17 SpA / 6 SpD / 7 Spe
+Mild Nature
+- Toxic Spikes
+- Thunderbolt
+- Parting Shot
+- Alluring Voice

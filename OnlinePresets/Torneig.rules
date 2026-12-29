@@ -1,8 +1,8 @@
-Combate Nivel 100
-Combate individual a nivel 100.
+Combate Nivel 50
+Combate individual a nivel 50.
 1
 1,6
-FixedLevelAdjustment;int;100
+FixedLevelAdjustment;int;50
 2
 EndlessClause
 SleepClause
