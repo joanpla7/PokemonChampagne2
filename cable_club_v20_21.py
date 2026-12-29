@@ -12,7 +12,7 @@ import logging
 
 # This is the v20\v21 version of the server. It is not compatible with earlier versions of the script
 
-HOST = r"127.0.0.1"
+HOST = r"0.0.0.0"
 PORT = 25565
 PBS_DIR = r"./PBS"
 LOG_DIR = r"."
@@ -353,6 +353,7 @@ def make_party_validator(pbs_dir):
 
     def validate_party(record):
         errors = []
+        errors2 = []
         try:
             for _ in range(record.int()):
                 def validate_pokemon():
@@ -542,7 +543,7 @@ def make_party_validator(pbs_dir):
             errors.append(str(e))
         if errors: logging.debug('Errors: %s', errors)
         logging.debug('--END PARTY VALIDATION--')
-        return not errors
+        return not errors2
         
         
 

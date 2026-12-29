@@ -1,0 +1,65 @@
+GORDO (Garchomp) (M) @ Life Orb
+Ability: Supersweet Syrup
+Happiness: 75
+EVs: 1 HP / 1 Atk / 1 Def / 1 SpA / 1 SpD / 1 Spe
+IVs: 18 HP / 20 Atk / 18 Def / 18 SpA / 26 SpD / 11 Spe
+Timid Nature
+- Earthquake
+- Dragon Claw
+- Flip Turn
+- Strength
+
+SARDINILLA (Barraskewda) (M) @ Booster Energy
+Ability: Quark Drive
+Shiny: Yes
+Happiness: 175
+EVs: 2 HP / 1 Atk / 5 Def / 2 SpA / 1 SpD / 2 Spe
+IVs: 4 HP / 25 Atk / 14 Def / 9 SpA / 14 SpD / 18 Spe
+Adamant Nature
+- Liquidation
+- Ice Spinner
+- Wild Charge
+- Shift Gear
+
+HITLER (Darmanitan) (M) @ Sitrus Berry
+Ability: Supreme Overlord
+Happiness: 75
+EVs: 1 HP / 1 Atk / 1 Def / 1 SpA / 1 SpD / 1 Spe
+IVs: 6 HP / 15 Atk / 7 Def / 6 SpA / 28 SpD / 5 Spe
+Bold Nature
+- Flamethrower
+- Psyshock
+- Freezy Frost
+- Roost
+
+LOLO (Skarmory) (M) @ Metal Coat
+Ability: Steely Spirit
+EVs: 48 HP / 105 Atk / 40 Def / 49 SpA / 49 SpD / 43 Spe
+IVs: 28 HP / 26 Atk / 28 Def / 30 SpA / 26 SpD / 14 Spe
+Gentle Nature
+- Sacred Sword
+- Trop Kick
+- Dragon Ascent
+- Iron Tail
+
+PEPIN (Annihilape) (M) @ Leftovers
+Ability: Quick Feet
+Happiness: 60
+EVs: 1 HP / 1 Atk / 1 Def / 1 SpA / 1 SpD / 1 Spe
+IVs: 22 HP / 17 Atk / 12 Def / 2 SpA / 25 SpD / 16 Spe
+Serious Nature
+- Drain Punch
+- Substitute
+- Bulk Up
+- Shadow Claw
+
+Kingambit (M) @ Focus Sash
+Ability: Tinted Lens
+Happiness: 58
+EVs: 1 HP / 1 Atk / 1 Def / 1 SpA / 1 SpD / 1 Spe
+IVs: 15 HP / 26 Atk / 26 SpA / 29 SpD / 15 Spe
+Bashful Nature
+- Stealth Rock
+- Payback
+- Iron Head
+- Recover

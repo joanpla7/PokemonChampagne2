@@ -104,3 +104,77 @@
 2026-12-04 14:29:19,533: INFO: 127.0.0.1:61473/connected: disconnected (client disconnected)
 2026-12-04 14:29:19,534: INFO: 127.0.0.1:61472/connected: disconnected (peer disconnected)
 2026-12-04 17:23:41,296: INFO: Stopping Server
+2026-12-29 16:48:16,746: INFO: ---------------
+2026-12-29 16:48:16,851: INFO: Refreshing Rules due to changes
+2026-12-29 16:48:16,856: INFO: Started Server on 100.72.143.30:25565
+2026-12-29 16:49:33,562: INFO: Stopping Server
+2026-12-29 16:56:55,191: INFO: ---------------
+2026-12-29 16:56:55,287: INFO: Refreshing Rules due to changes
+2026-12-29 16:56:55,288: INFO: Started Server on 100.72.143.30:25565
+2026-12-29 16:59:16,102: INFO: 100.72.143.30:63979/connecting: connect
+2026-12-29 16:59:16,105: INFO: 100.72.143.30:63979/connecting: disconnected (invalid party)
+2026-12-29 16:59:56,295: INFO: 100.72.143.30:63987/connecting: connect
+2026-12-29 16:59:56,300: INFO: 100.72.143.30:63987/connecting: disconnected (invalid party)
+2026-12-29 17:02:43,083: INFO: 100.72.143.30:62241/connecting: connect
+2026-12-29 17:02:43,088: INFO: 100.72.143.30:62241/connecting: disconnected (invalid party)
+2026-12-29 17:05:30,497: INFO: Stopping Server
+2026-12-29 17:06:55,286: INFO: ---------------
+2026-12-29 17:06:55,381: INFO: Refreshing Rules due to changes
+2026-12-29 17:06:55,382: INFO: Started Server on 0.0.0.0:25565
+2026-12-29 17:07:24,587: INFO: 100.72.143.30:52011/connecting: connect
+2026-12-29 17:07:24,590: INFO: 100.72.143.30:52011/connecting: disconnected (invalid party)
+2026-12-29 17:08:09,553: INFO: 100.72.143.30:57676/connecting: connect
+2026-12-29 17:08:09,557: INFO: 100.72.143.30:57676/connecting: disconnected (invalid party)
+2026-12-29 17:12:48,066: INFO: Stopping Server
+2026-12-29 17:12:52,248: INFO: ---------------
+2026-12-29 17:12:52,346: INFO: Refreshing Rules due to changes
+2026-12-29 17:12:52,347: INFO: Started Server on 0.0.0.0:25565
+2026-12-29 17:13:00,877: INFO: 100.72.143.30:65331/connecting: connect
+2026-12-29 17:13:00,882: DEBUG: 100.72.143.30:65331/connecting: Trainer Plakemon, id 13637 (0x4e603545) -> Searching 13637
+2026-12-29 17:13:00,882: DEBUG: Species: BANETTE
+2026-12-29 17:13:00,882: DEBUG: invalid owner name: Don Prodigio
+2026-12-29 17:13:00,882: DEBUG: invalid move id: LEAFTORNADO
+2026-12-29 17:13:00,882: DEBUG: invalid move id: NOBLEROAR
+2026-12-29 17:13:00,882: DEBUG: invalid move id: HEALBELL
+2026-12-29 17:13:00,882: DEBUG: invalid move id: CONSTRICT
+2026-12-29 17:13:00,882: DEBUG: invalid first move id: LEAFTORNADO
+2026-12-29 17:13:00,882: DEBUG: invalid first move id: NOBLEROAR
+2026-12-29 17:13:00,882: DEBUG: invalid first move id: HEALBELL
+2026-12-29 17:13:00,882: DEBUG: invalid first move id: CONSTRICT
+2026-12-29 17:13:00,882: DEBUG: -------
+2026-12-29 17:13:00,882: DEBUG: Errors: ['invalid owner name', 'invalid move', 'invalid move', 'invalid move', 'invalid move', 'invalid first move', 'invalid first move', 'invalid first move', 'invalid first move']
+2026-12-29 17:13:00,882: DEBUG: --END PARTY VALIDATION--
+2026-12-29 17:13:00,882: INFO: 100.72.143.30:65331/connecting: disconnected (invalid party)
+2026-12-29 17:13:27,947: INFO: 100.72.143.30:58147/connecting: connect
+2026-12-29 17:13:27,949: DEBUG: 100.72.143.30:58147/connecting: Trainer Plakemon, id 13637 (0x4e603545) -> Searching 13637
+2026-12-29 17:13:27,950: DEBUG: Species: BANETTE
+2026-12-29 17:13:27,950: DEBUG: invalid owner name: Don Prodigio
+2026-12-29 17:13:27,950: DEBUG: invalid move id: LEAFTORNADO
+2026-12-29 17:13:27,950: DEBUG: invalid move id: NOBLEROAR
+2026-12-29 17:13:27,950: DEBUG: invalid move id: HEALBELL
+2026-12-29 17:13:27,950: DEBUG: invalid move id: CONSTRICT
+2026-12-29 17:13:27,950: DEBUG: invalid first move id: LEAFTORNADO
+2026-12-29 17:13:27,950: DEBUG: invalid first move id: NOBLEROAR
+2026-12-29 17:13:27,950: DEBUG: invalid first move id: HEALBELL
+2026-12-29 17:13:27,950: DEBUG: invalid first move id: CONSTRICT
+2026-12-29 17:13:27,950: DEBUG: -------
+2026-12-29 17:13:27,950: DEBUG: Errors: ['invalid owner name', 'invalid move', 'invalid move', 'invalid move', 'invalid move', 'invalid first move', 'invalid first move', 'invalid first move', 'invalid first move']
+2026-12-29 17:13:27,950: DEBUG: --END PARTY VALIDATION--
+2026-12-29 17:13:27,950: INFO: 100.72.143.30:58147/connecting: disconnected (invalid party)
+2026-12-29 17:14:41,497: INFO: 100.72.143.30:58802/connecting: connect
+2026-12-29 17:14:41,501: DEBUG: 100.72.143.30:58802/connecting: Trainer Plakemon, id 13637 (0x4e603545) -> Searching 13637
+2026-12-29 17:14:41,501: DEBUG: Species: TYPHLOSION
+2026-12-29 17:14:41,501: DEBUG: invalid move id: POWERGEM
+2026-12-29 17:14:41,501: DEBUG: invalid first move id: CHILLYRECEPTION
+2026-12-29 17:14:41,501: DEBUG: invalid first move id: ENTRAINMENT
+2026-12-29 17:14:41,501: DEBUG: invalid first move id: CONFUSION
+2026-12-29 17:14:41,501: DEBUG: invalid first move id: BUGBITE
+2026-12-29 17:14:41,501: DEBUG: invalid name: ASALTACUNAS
+2026-12-29 17:14:41,501: DEBUG: -------
+2026-12-29 17:14:41,501: DEBUG: Errors: ['invalid move', 'invalid first move', 'invalid first move', 'invalid first move', 'invalid first move', 'invalid name']
+2026-12-29 17:14:41,501: DEBUG: --END PARTY VALIDATION--
+2026-12-29 17:14:41,501: INFO: 100.72.143.30:58802/connecting: disconnected (invalid party)
+2026-12-29 17:22:31,646: INFO: Stopping Server
+2026-12-29 17:22:34,050: INFO: ---------------
+2026-12-29 17:22:34,155: INFO: Refreshing Rules due to changes
+2026-12-29 17:22:34,156: INFO: Started Server on 0.0.0.0:25565
