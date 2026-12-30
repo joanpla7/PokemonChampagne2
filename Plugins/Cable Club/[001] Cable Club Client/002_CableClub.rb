@@ -50,27 +50,6 @@ module CableClub
         end
       end
     end
-    # DEBUG: volcado de equipos para comparar entre clientes
-    begin
-      sf = lambda { |&blk| begin; blk.call.to_s; rescue => e; "ERR(#{e.class})"; end }
-      File.open("CC_PARTY_DUMP_#{$player.name}.txt", "a") do |f|
-        f.puts("=== #{Time.now} ===")
-        [["MIO", player_party], ["RIVAL", partner_party]].each do |lbl, party|
-          party.each_with_index do |pk, i|
-            f.puts("#{lbl}#{i}: " +
-              "sp=#{sf.call { pk.species }} lv=#{sf.call { pk.level }} form=#{sf.call { pk.form }} " +
-              "abil=#{sf.call { pk.ability_id }} idx=#{sf.call { pk.ability_index }} " +
-              "nat=#{sf.call { pk.nature_id }} item=#{sf.call { pk.item_id }} gender=#{sf.call { pk.gender }} " +
-              "moves=#{sf.call { pk.moves.map { |m| m.id }.join(',') }} " +
-              "iv=#{sf.call { pk.iv.values.join('/') }} ev=#{sf.call { pk.ev.values.join('/') }} " +
-              "stats=#{sf.call { [pk.totalhp, pk.attack, pk.defense, pk.spatk, pk.spdef, pk.speed].join('/') }} " +
-              "hp=#{sf.call { pk.hp }}")
-          end
-        end
-      end
-    rescue => e
-      echoln "dump error: #{e.message}"
-    end
     olditems  = player_party.transform { |p| p.item_id }
     olditems2 = partner_party.transform { |p| p.item_id }
     if !DISABLE_SKETCH_ONLINE
@@ -392,8 +371,10 @@ module CableClub
     end
     pkmn.gender = record.int
     pkmn.shiny = record.nil_or(:bool)
-    pkmn.ability = record.nil_or(:sym)
+    # PARCHE: ability_index= borra @ability en Essentials 21.1, asi que se asigna primero el indice
+    abil_id = record.nil_or(:sym)
     pkmn.ability_index = record.nil_or(:int)
+    pkmn.ability = abil_id
     pkmn.nature = record.sym
     pkmn.nature_for_stats = record.nil_or(:sym)
     GameData::Stat.each_main do |s|
