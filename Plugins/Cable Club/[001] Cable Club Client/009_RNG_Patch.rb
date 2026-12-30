@@ -408,10 +408,9 @@ module ZCable
         val = @rng.rand
         req = "Float(0.0-1.0)"
       end
-      trace = caller(1, 1).first 
+      trace = caller(2, 2).join(' < ') 
 
-      trace = trace.split("/").last if trace
-      log_line = sprintf("[%04d] %-15s => %-10s | %s", @call_count, req, val.to_s, trace)
+            log_line = sprintf("[%04d] %-15s => %-10s | %s", @call_count, req, val.to_s, trace)
       filename = "Z_RNG_LOG_CLIENTE_#{$player ? $player.id : 'UNKNOWN'}.txt"      
       
       File.open(filename, "a") do |f|

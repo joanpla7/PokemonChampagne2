@@ -52,14 +52,19 @@ module CableClub
     end
     # DEBUG: volcado de equipos para comparar entre clientes
     begin
+      sf = lambda { |&blk| begin; blk.call.to_s; rescue => e; "ERR(#{e.class})"; end }
       File.open("CC_PARTY_DUMP_#{$player.name}.txt", "a") do |f|
         f.puts("=== #{Time.now} ===")
-        { "MIO" => player_party, "RIVAL" => partner_party }.each do |lbl, party|
+        [["MIO", player_party], ["RIVAL", partner_party]].each do |lbl, party|
           party.each_with_index do |pk, i|
-            f.puts("#{lbl}#{i}: #{pk.species} lv#{pk.level} form#{pk.form} abil=#{pk.ability_id}/idx#{pk.ability_index} nat=#{pk.nature_id} item=#{pk.item_id} " +
-                   "moves=#{pk.moves.map { |m| m.id }.join(',')} iv=#{GameData::Stat.each_main.map { |st| pk.iv[st.id] }.join('/')} " +
-                   "ev=#{GameData::Stat.each_main.map { |st| pk.ev[st.id] }.join('/')} " +
-                   "stats=#{pk.totalhp}/#{pk.attack}/#{pk.defense}/#{pk.spatk}/#{pk.spdef}/#{pk.speed} gender=#{pk.gender}")
+            f.puts("#{lbl}#{i}: " +
+              "sp=#{sf.call { pk.species }} lv=#{sf.call { pk.level }} form=#{sf.call { pk.form }} " +
+              "abil=#{sf.call { pk.ability_id }} idx=#{sf.call { pk.ability_index }} " +
+              "nat=#{sf.call { pk.nature_id }} item=#{sf.call { pk.item_id }} gender=#{sf.call { pk.gender }} " +
+              "moves=#{sf.call { pk.moves.map { |m| m.id }.join(',') }} " +
+              "iv=#{sf.call { pk.iv.values.join('/') }} ev=#{sf.call { pk.ev.values.join('/') }} " +
+              "stats=#{sf.call { [pk.totalhp, pk.attack, pk.defense, pk.spatk, pk.spdef, pk.speed].join('/') }} " +
+              "hp=#{sf.call { pk.hp }}")
           end
         end
       end
