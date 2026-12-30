@@ -226,10 +226,13 @@ class Battle::AI_CableClub < Battle::AI
       target_order = CableClub::pokemon_target_order(@battle.client_id)
       @battle.connection.send do |writer|
         writer.sym(:battle_data)
-        cur_seed = @battle.battleRNG.srand
-        @battle.battleRNG.srand(cur_seed)
+        turn_seed = 0
+        if @battle.client_id == 0
+          turn_seed = Kernel.rand(2**31)
+          @battle.z_rng = ZCable::BattleRNG.new(turn_seed)
+        end
         writer.sym(:seed)
-        writer.int(cur_seed)       
+        writer.int(turn_seed)       
         writer.sym(:mechanic)
         mega = @battle.megaEvolution[0][0]
         mega ^= 1 if mega >= 0
@@ -301,7 +304,7 @@ class Battle::AI_CableClub < Battle::AI
                 case (t = record.sym)
                 when :seed
                   seed = record.int
-                  @battle.battleRNG.srand(seed) if @battle.client_id == 1                 
+                  @battle.z_rng = ZCable::BattleRNG.new(seed) if @battle.client_id == 1                 
                 when :mechanic
                   @battle.megaEvolution[1][0] = record.int
                   
@@ -392,7 +395,6 @@ end
 # DESCOMENTA PARA GENERAR UN .txt CON LOS NUMEROS GENERADOS DURANTE CADA TURNO DEL COMBATE
 #==============================================================================================
 
-=begin
 module ZCable
   class BattleRNG
     def rand(max = nil)
@@ -449,4 +451,3 @@ class Battle
 end
 
 Dir.glob("Z_RNG_LOG_CLIENTE_*.txt").each { |f| File.delete(f) }
-=end

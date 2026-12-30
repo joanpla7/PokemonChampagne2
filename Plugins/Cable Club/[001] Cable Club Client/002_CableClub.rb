@@ -31,6 +31,41 @@ module CableClub
   def self.do_battle(connection, client_id, seed, battle_rules, player_party, partner, partner_party)
     $player.heal_party # Avoids having to transmit damaged state.
     partner_party.each{|pkmn| pkmn.heal} # back to back battles desync without it.
+    # PARCHE: ajuste de nivel fijo (ej. Nivel 50) leido de rules_hash
+    fixed_level = nil
+    la = battle_rules.rules_hash[:level_adjust] rescue nil
+    if la && la[0].to_s == "FixedLevelAdjustment"
+      arg = la[1]
+      arg = arg[1] if arg.is_a?(Array)
+      fixed_level = arg.to_i if arg.to_i > 0
+    end
+    old_levels = nil
+    if fixed_level
+      old_levels = [player_party, partner_party].map { |party| party.map { |pkmn| pkmn.exp } }
+      [player_party, partner_party].each do |party|
+        party.each do |pkmn|
+          pkmn.level = fixed_level
+          pkmn.calc_stats
+          pkmn.heal
+        end
+      end
+    end
+    # DEBUG: volcado de equipos para comparar entre clientes
+    begin
+      File.open("CC_PARTY_DUMP_#{$player.name}.txt", "a") do |f|
+        f.puts("=== #{Time.now} ===")
+        { "MIO" => player_party, "RIVAL" => partner_party }.each do |lbl, party|
+          party.each_with_index do |pk, i|
+            f.puts("#{lbl}#{i}: #{pk.species} lv#{pk.level} form#{pk.form} abil=#{pk.ability_id}/idx#{pk.ability_index} nat=#{pk.nature_id} item=#{pk.item_id} " +
+                   "moves=#{pk.moves.map { |m| m.id }.join(',')} iv=#{GameData::Stat.each_main.map { |st| pk.iv[st.id] }.join('/')} " +
+                   "ev=#{GameData::Stat.each_main.map { |st| pk.ev[st.id] }.join('/')} " +
+                   "stats=#{pk.totalhp}/#{pk.attack}/#{pk.defense}/#{pk.spatk}/#{pk.spdef}/#{pk.speed} gender=#{pk.gender}")
+          end
+        end
+      end
+    rescue => e
+      echoln "dump error: #{e.message}"
+    end
     olditems  = player_party.transform { |p| p.item_id }
     olditems2 = partner_party.transform { |p| p.item_id }
     if !DISABLE_SKETCH_ONLINE
@@ -67,6 +102,14 @@ module CableClub
           scene.pbEndBattle(0)
           exc = $!
         ensure
+          if old_levels
+            [player_party, partner_party].each_with_index do |party, pi|
+              party.each_with_index do |pkmn, i|
+                pkmn.exp = old_levels[pi][i]
+                pkmn.calc_stats
+              end
+            end
+          end
           if PluginManager.installed?("Terastal Phenomenon") ||
              PluginManager.installed?("[DBK] Terastallization")
             $player.tera_charged = old_tera
